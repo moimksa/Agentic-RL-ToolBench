@@ -1,0 +1,13 @@
+base_model_debug: Qwen/Qwen2.5-1.5B-Instruct
+base_model_main: Qwen/Qwen2.5-3B-Instruct
+served_model_name: telecom-support-qwen
+local_vllm:
+  host: 127.0.0.1
+  port: 8000
+  api_base: http://127.0.0.1:8000/v1
+  tensor_parallel_size: 1
+  gpu_memory_utilization: 0.88
+notes:
+  - Use 1.5B to validate data and trainer wiring.
+  - Use 3B LoRA/QLoRA for the main single-4090 run.
+

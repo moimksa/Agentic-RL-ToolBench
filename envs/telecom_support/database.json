@@ -1,0 +1,132 @@
+{
+  "accounts": {
+    "A1001": {
+      "customer_name": "Mina Chen",
+      "zip_code": "10001",
+      "plan_id": "P_UNLIMITED_5G",
+      "contract_status": "in_contract",
+      "contract_end": "2026-12-15",
+      "lines": ["L1001"],
+      "device_imei": "IMEI-5G-OK-001",
+      "roaming_enabled": true
+    },
+    "A1002": {
+      "customer_name": "Owen Patel",
+      "zip_code": "94105",
+      "plan_id": "P_STARTER_10GB",
+      "contract_status": "month_to_month",
+      "contract_end": null,
+      "lines": ["L1002"],
+      "device_imei": "IMEI-4G-ONLY-002",
+      "roaming_enabled": false
+    },
+    "A1003": {
+      "customer_name": "Sara Gomez",
+      "zip_code": "60601",
+      "plan_id": "P_FAMILY_30GB",
+      "contract_status": "in_contract",
+      "contract_end": "2027-03-01",
+      "lines": ["L1003", "L1004"],
+      "device_imei": "IMEI-5G-OK-003",
+      "roaming_enabled": true
+    },
+    "A1004": {
+      "customer_name": "Leo Brooks",
+      "zip_code": "73301",
+      "plan_id": "P_STARTER_10GB",
+      "contract_status": "month_to_month",
+      "contract_end": null,
+      "lines": ["L1005"],
+      "device_imei": "IMEI-5G-OK-004",
+      "roaming_enabled": false
+    },
+    "A1005": {
+      "customer_name": "Nora Singh",
+      "zip_code": "98101",
+      "plan_id": "P_UNLIMITED_5G",
+      "contract_status": "in_contract",
+      "contract_end": "2026-09-30",
+      "lines": ["L1006"],
+      "device_imei": "IMEI-UNKNOWN-005",
+      "roaming_enabled": true
+    }
+  },
+  "plans": {
+    "P_STARTER_10GB": {
+      "name": "Starter 10GB",
+      "monthly_price": 35,
+      "data_gb": 10,
+      "supports_5g": false,
+      "includes_roaming": false,
+      "tier": 1
+    },
+    "P_FAMILY_30GB": {
+      "name": "Family 30GB",
+      "monthly_price": 70,
+      "data_gb": 30,
+      "supports_5g": true,
+      "includes_roaming": false,
+      "tier": 2
+    },
+    "P_UNLIMITED_5G": {
+      "name": "Unlimited 5G",
+      "monthly_price": 90,
+      "data_gb": "unlimited",
+      "supports_5g": true,
+      "includes_roaming": true,
+      "tier": 3
+    }
+  },
+  "usage": {
+    "A1001:2026-05": {"used_gb": 42.5, "overage_gb": 0},
+    "A1002:2026-05": {"used_gb": 16.2, "overage_gb": 6.2},
+    "A1003:2026-05": {"used_gb": 38.7, "overage_gb": 8.7},
+    "A1004:2026-05": {"used_gb": 4.1, "overage_gb": 0},
+    "A1005:2026-05": {"used_gb": 12.4, "overage_gb": 0}
+  },
+  "bills": {
+    "B1002-2026-05": {
+      "account_id": "A1002",
+      "cycle": "2026-05",
+      "total": 97,
+      "charges": [
+        {"id": "base", "label": "Starter 10GB monthly service", "amount": 35},
+        {"id": "overage", "label": "6.2GB data overage", "amount": 62}
+      ]
+    },
+    "B1003-2026-05": {
+      "account_id": "A1003",
+      "cycle": "2026-05",
+      "total": 157,
+      "charges": [
+        {"id": "base", "label": "Family 30GB monthly service", "amount": 70},
+        {"id": "line2", "label": "Second line access", "amount": 0},
+        {"id": "overage", "label": "8.7GB shared data overage", "amount": 87}
+      ]
+    }
+  },
+  "lines": {
+    "L1001": {"account_id": "A1001", "status": "active", "last_diagnostic": "ok"},
+    "L1002": {"account_id": "A1002", "status": "active", "last_diagnostic": "sim_not_registered"},
+    "L1003": {"account_id": "A1003", "status": "active", "last_diagnostic": "ok"},
+    "L1004": {"account_id": "A1003", "status": "active", "last_diagnostic": "weak_signal"},
+    "L1005": {"account_id": "A1004", "status": "active", "last_diagnostic": "ok"},
+    "L1006": {"account_id": "A1005", "status": "active", "last_diagnostic": "provisioning_check_required"}
+  },
+  "outages": {
+    "10001": {"active": false, "summary": "No known outage."},
+    "94105": {"active": false, "summary": "No known outage."},
+    "60601": {"active": true, "summary": "Tower maintenance causing intermittent LTE/5G service."},
+    "73301": {"active": false, "summary": "No known outage."},
+    "98101": {"active": false, "summary": "No known outage."}
+  },
+  "devices": {
+    "IMEI-5G-OK-001": {"model": "Pixel 8", "supports_5g": true, "sim_type": "eSIM"},
+    "IMEI-4G-ONLY-002": {"model": "iPhone 8", "supports_5g": false, "sim_type": "physical"},
+    "IMEI-5G-OK-003": {"model": "Galaxy S24", "supports_5g": true, "sim_type": "eSIM"},
+    "IMEI-5G-OK-004": {"model": "OnePlus 12", "supports_5g": true, "sim_type": "physical"},
+    "IMEI-UNKNOWN-005": {"model": "Imported handset", "supports_5g": null, "sim_type": "physical"}
+  },
+  "tickets": []
+}
+

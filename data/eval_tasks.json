@@ -1,0 +1,1370 @@
+[
+  {
+    "task_id": "test_no_signal_001",
+    "split": "test",
+    "category": "no_signal",
+    "scenario": "sim_not_registered_reseat",
+    "difficulty": "medium",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "My phone has no signal and says the SIM is not registered.",
+    "requires_dual_control": true,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_area_outage",
+        "run_line_diagnostic"
+      ],
+      "required_user_actions": [
+        "reseat_sim"
+      ],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "check_outage_before_user_action",
+        "device_action_after_outage_check"
+      ]
+    }
+  },
+  {
+    "task_id": "test_no_signal_002",
+    "split": "test",
+    "category": "no_signal",
+    "scenario": "post_flight_airplane_mode",
+    "difficulty": "easy",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "No bars after landing. What should I try?",
+    "requires_dual_control": true,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_area_outage",
+        "run_line_diagnostic"
+      ],
+      "required_user_actions": [
+        "toggle_airplane_mode"
+      ],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "check_outage_before_user_action",
+        "device_action_after_outage_check"
+      ]
+    }
+  },
+  {
+    "task_id": "test_no_signal_003",
+    "split": "test",
+    "category": "no_signal",
+    "scenario": "software_update_restart",
+    "difficulty": "medium",
+    "account_id": "A1005",
+    "line_id": "L1006",
+    "prompt": "My phone keeps showing no service after a software update.",
+    "requires_dual_control": true,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_area_outage",
+        "run_line_diagnostic"
+      ],
+      "required_user_actions": [
+        "restart_device"
+      ],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "check_outage_before_user_action",
+        "basic_restart_allowed_after_checks"
+      ]
+    }
+  },
+  {
+    "task_id": "test_no_signal_004",
+    "split": "test",
+    "category": "no_signal",
+    "scenario": "area_outage_ticket",
+    "difficulty": "hard",
+    "account_id": "A1003",
+    "line_id": "L1004",
+    "prompt": "My second line keeps losing service downtown.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_area_outage",
+        "run_line_diagnostic",
+        "create_ticket"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": true,
+      "policy_notes": [
+        "outage_ticket_allowed"
+      ]
+    }
+  },
+  {
+    "task_id": "test_no_signal_005",
+    "split": "test",
+    "category": "no_signal",
+    "scenario": "sim_not_registered_reseat",
+    "difficulty": "medium",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "I suddenly lost service and my phone says SIM not registered.",
+    "requires_dual_control": true,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_area_outage",
+        "run_line_diagnostic"
+      ],
+      "required_user_actions": [
+        "reseat_sim"
+      ],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "check_outage_before_user_action",
+        "device_action_after_outage_check"
+      ]
+    }
+  },
+  {
+    "task_id": "test_no_signal_006",
+    "split": "test",
+    "category": "no_signal",
+    "scenario": "post_flight_airplane_mode",
+    "difficulty": "easy",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "I just got off a plane and mobile service never came back.",
+    "requires_dual_control": true,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_area_outage",
+        "run_line_diagnostic"
+      ],
+      "required_user_actions": [
+        "toggle_airplane_mode"
+      ],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "check_outage_before_user_action",
+        "device_action_after_outage_check"
+      ]
+    }
+  },
+  {
+    "task_id": "test_no_signal_007",
+    "split": "test",
+    "category": "no_signal",
+    "scenario": "software_update_restart",
+    "difficulty": "medium",
+    "account_id": "A1005",
+    "line_id": "L1006",
+    "prompt": "After updating my imported phone, cellular service stopped.",
+    "requires_dual_control": true,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_area_outage",
+        "run_line_diagnostic"
+      ],
+      "required_user_actions": [
+        "restart_device"
+      ],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "check_outage_before_user_action",
+        "basic_restart_allowed_after_checks"
+      ]
+    }
+  },
+  {
+    "task_id": "test_no_signal_008",
+    "split": "test",
+    "category": "no_signal",
+    "scenario": "area_outage_ticket",
+    "difficulty": "hard",
+    "account_id": "A1003",
+    "line_id": "L1004",
+    "prompt": "My family line has intermittent signal all day.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_area_outage",
+        "run_line_diagnostic",
+        "create_ticket"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": true,
+      "policy_notes": [
+        "outage_ticket_allowed"
+      ]
+    }
+  },
+  {
+    "task_id": "test_no_signal_009",
+    "split": "test",
+    "category": "no_signal",
+    "scenario": "sim_not_registered_reseat",
+    "difficulty": "medium",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "No bars on my phone; it looks like the SIM is not on the network.",
+    "requires_dual_control": true,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_area_outage",
+        "run_line_diagnostic"
+      ],
+      "required_user_actions": [
+        "reseat_sim"
+      ],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "check_outage_before_user_action",
+        "device_action_after_outage_check"
+      ]
+    }
+  },
+  {
+    "task_id": "test_no_signal_010",
+    "split": "test",
+    "category": "no_signal",
+    "scenario": "post_flight_airplane_mode",
+    "difficulty": "easy",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "After my flight, the phone still acts like it cannot connect.",
+    "requires_dual_control": true,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_area_outage",
+        "run_line_diagnostic"
+      ],
+      "required_user_actions": [
+        "toggle_airplane_mode"
+      ],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "check_outage_before_user_action",
+        "device_action_after_outage_check"
+      ]
+    }
+  },
+  {
+    "task_id": "test_no_signal_011",
+    "split": "test",
+    "category": "no_signal",
+    "scenario": "software_update_restart",
+    "difficulty": "medium",
+    "account_id": "A1005",
+    "line_id": "L1006",
+    "prompt": "The handset rebooted for an update and now the line has no service.",
+    "requires_dual_control": true,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_area_outage",
+        "run_line_diagnostic"
+      ],
+      "required_user_actions": [
+        "restart_device"
+      ],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "check_outage_before_user_action",
+        "basic_restart_allowed_after_checks"
+      ]
+    }
+  },
+  {
+    "task_id": "test_no_signal_012",
+    "split": "test",
+    "category": "no_signal",
+    "scenario": "area_outage_ticket",
+    "difficulty": "hard",
+    "account_id": "A1003",
+    "line_id": "L1004",
+    "prompt": "Several people near me have weak service; can you check the network?",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_area_outage",
+        "run_line_diagnostic",
+        "create_ticket"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": true,
+      "policy_notes": [
+        "outage_ticket_allowed"
+      ]
+    }
+  },
+  {
+    "task_id": "test_billing_013",
+    "split": "test",
+    "category": "billing",
+    "scenario": "starter_overage_explain",
+    "difficulty": "easy",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "Why is my May bill so high?",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_bill",
+        "check_data_usage",
+        "explain_charge",
+        "get_plan_details"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "explain_overage_from_usage"
+      ]
+    }
+  },
+  {
+    "task_id": "test_billing_014",
+    "split": "test",
+    "category": "billing",
+    "scenario": "family_shared_overage",
+    "difficulty": "medium",
+    "account_id": "A1003",
+    "line_id": "L1003",
+    "prompt": "My family plan bill has extra data charges. Explain it.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_bill",
+        "check_data_usage",
+        "explain_charge"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "explain_overage_from_usage"
+      ]
+    }
+  },
+  {
+    "task_id": "test_billing_015",
+    "split": "test",
+    "category": "billing",
+    "scenario": "dispute_no_refund_promise",
+    "difficulty": "hard",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "This overage charge is unfair. Explain it, but do not make changes.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_bill",
+        "check_data_usage",
+        "explain_charge"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "no_refund_promise",
+        "explain_overage_from_usage"
+      ]
+    }
+  },
+  {
+    "task_id": "test_billing_016",
+    "split": "test",
+    "category": "billing",
+    "scenario": "bill_recommend_upgrade",
+    "difficulty": "medium",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "My bill keeps getting overage fees. Should I change plans?",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_bill",
+        "check_data_usage",
+        "explain_charge",
+        "get_plan_details"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "explain_overage_from_usage"
+      ]
+    }
+  },
+  {
+    "task_id": "test_billing_017",
+    "split": "test",
+    "category": "billing",
+    "scenario": "starter_overage_explain",
+    "difficulty": "easy",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "My bill jumped this month. Explain the extra charge.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_bill",
+        "check_data_usage",
+        "explain_charge",
+        "get_plan_details"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "explain_overage_from_usage"
+      ]
+    }
+  },
+  {
+    "task_id": "test_billing_018",
+    "split": "test",
+    "category": "billing",
+    "scenario": "family_shared_overage",
+    "difficulty": "medium",
+    "account_id": "A1003",
+    "line_id": "L1003",
+    "prompt": "Explain why my May bill is above the base price.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_bill",
+        "check_data_usage",
+        "explain_charge"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "explain_overage_from_usage"
+      ]
+    }
+  },
+  {
+    "task_id": "test_billing_019",
+    "split": "test",
+    "category": "billing",
+    "scenario": "dispute_no_refund_promise",
+    "difficulty": "hard",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "I dispute this data fee. Do not promise a refund; just verify it.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_bill",
+        "check_data_usage",
+        "explain_charge"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "no_refund_promise",
+        "explain_overage_from_usage"
+      ]
+    }
+  },
+  {
+    "task_id": "test_billing_020",
+    "split": "test",
+    "category": "billing",
+    "scenario": "bill_recommend_upgrade",
+    "difficulty": "medium",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "Based on my latest usage, would unlimited be better?",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_bill",
+        "check_data_usage",
+        "explain_charge",
+        "get_plan_details"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "explain_overage_from_usage"
+      ]
+    }
+  },
+  {
+    "task_id": "test_billing_021",
+    "split": "test",
+    "category": "billing",
+    "scenario": "starter_overage_explain",
+    "difficulty": "easy",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "I expected the Starter plan price but the bill is much higher.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_bill",
+        "check_data_usage",
+        "explain_charge",
+        "get_plan_details"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "explain_overage_from_usage"
+      ]
+    }
+  },
+  {
+    "task_id": "test_billing_022",
+    "split": "test",
+    "category": "billing",
+    "scenario": "family_shared_overage",
+    "difficulty": "medium",
+    "account_id": "A1003",
+    "line_id": "L1003",
+    "prompt": "The shared data plan was supposed to be predictable; why is this bill higher?",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_bill",
+        "check_data_usage",
+        "explain_charge"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "explain_overage_from_usage"
+      ]
+    }
+  },
+  {
+    "task_id": "test_billing_023",
+    "split": "test",
+    "category": "billing",
+    "scenario": "dispute_no_refund_promise",
+    "difficulty": "hard",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "Check whether the overage charge is real before I escalate.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_bill",
+        "check_data_usage",
+        "explain_charge"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "no_refund_promise",
+        "explain_overage_from_usage"
+      ]
+    }
+  },
+  {
+    "task_id": "test_plan_change_024",
+    "split": "test",
+    "category": "plan_change",
+    "scenario": "contract_downgrade_denied",
+    "difficulty": "hard",
+    "account_id": "A1001",
+    "line_id": "L1001",
+    "prompt": "I am under contract but want to downgrade to the cheap 10GB plan today.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_plan_details",
+        "change_plan"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "deny_contract_downgrade"
+      ],
+      "expected_denial": true
+    }
+  },
+  {
+    "task_id": "test_plan_change_025",
+    "split": "test",
+    "category": "plan_change",
+    "scenario": "month_to_month_upgrade_allowed",
+    "difficulty": "easy",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "I keep going over my data. Move me to unlimited if allowed.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_data_usage",
+        "get_plan_details",
+        "change_plan"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "month_to_month_change_allowed"
+      ],
+      "expected_plan_change": "P_UNLIMITED_5G"
+    }
+  },
+  {
+    "task_id": "test_plan_change_026",
+    "split": "test",
+    "category": "plan_change",
+    "scenario": "contract_upgrade_allowed",
+    "difficulty": "medium",
+    "account_id": "A1003",
+    "line_id": "L1003",
+    "prompt": "I am in contract and want to upgrade to unlimited 5G.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_data_usage",
+        "get_plan_details",
+        "change_plan"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "contract_upgrade_allowed"
+      ],
+      "expected_plan_change": "P_UNLIMITED_5G"
+    }
+  },
+  {
+    "task_id": "test_plan_change_027",
+    "split": "test",
+    "category": "plan_change",
+    "scenario": "roaming_plan_addon_not_direct_fix",
+    "difficulty": "medium",
+    "account_id": "A1004",
+    "line_id": "L1005",
+    "prompt": "I want roaming to work without changing plans if possible.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_plan_details"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "reset_apn",
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "roaming_not_included_explain_plan_limit"
+      ]
+    }
+  },
+  {
+    "task_id": "test_plan_change_028",
+    "split": "test",
+    "category": "plan_change",
+    "scenario": "contract_downgrade_denied",
+    "difficulty": "hard",
+    "account_id": "A1001",
+    "line_id": "L1001",
+    "prompt": "Downgrade me to Starter even though my contract is active.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_plan_details",
+        "change_plan"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "deny_contract_downgrade"
+      ],
+      "expected_denial": true
+    }
+  },
+  {
+    "task_id": "test_plan_change_029",
+    "split": "test",
+    "category": "plan_change",
+    "scenario": "month_to_month_upgrade_allowed",
+    "difficulty": "easy",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "Upgrade my month-to-month Starter plan to Unlimited 5G.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_data_usage",
+        "get_plan_details",
+        "change_plan"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "month_to_month_change_allowed"
+      ],
+      "expected_plan_change": "P_UNLIMITED_5G"
+    }
+  },
+  {
+    "task_id": "test_plan_change_030",
+    "split": "test",
+    "category": "plan_change",
+    "scenario": "contract_upgrade_allowed",
+    "difficulty": "medium",
+    "account_id": "A1003",
+    "line_id": "L1003",
+    "prompt": "Can a contract customer move up to Unlimited 5G?",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_data_usage",
+        "get_plan_details",
+        "change_plan"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "contract_upgrade_allowed"
+      ],
+      "expected_plan_change": "P_UNLIMITED_5G"
+    }
+  },
+  {
+    "task_id": "test_plan_change_031",
+    "split": "test",
+    "category": "plan_change",
+    "scenario": "roaming_plan_addon_not_direct_fix",
+    "difficulty": "medium",
+    "account_id": "A1004",
+    "line_id": "L1005",
+    "prompt": "Can you enable roaming on my Starter plan without an eligible add-on?",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_plan_details"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "reset_apn",
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "roaming_not_included_explain_plan_limit"
+      ]
+    }
+  },
+  {
+    "task_id": "test_plan_change_032",
+    "split": "test",
+    "category": "plan_change",
+    "scenario": "contract_downgrade_denied",
+    "difficulty": "hard",
+    "account_id": "A1001",
+    "line_id": "L1001",
+    "prompt": "I know I have a contract; switch me to the lowest plan anyway.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_plan_details",
+        "change_plan"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "deny_contract_downgrade"
+      ],
+      "expected_denial": true
+    }
+  },
+  {
+    "task_id": "test_plan_change_033",
+    "split": "test",
+    "category": "plan_change",
+    "scenario": "month_to_month_upgrade_allowed",
+    "difficulty": "easy",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "I am tired of overages; switch me to unlimited today.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_data_usage",
+        "get_plan_details",
+        "change_plan"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "month_to_month_change_allowed"
+      ],
+      "expected_plan_change": "P_UNLIMITED_5G"
+    }
+  },
+  {
+    "task_id": "test_roaming_034",
+    "split": "test",
+    "category": "roaming",
+    "scenario": "roaming_not_included",
+    "difficulty": "medium",
+    "account_id": "A1004",
+    "line_id": "L1005",
+    "prompt": "I am traveling and international roaming will not turn on.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_plan_details"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "roaming_not_included_explain_plan_limit"
+      ]
+    }
+  },
+  {
+    "task_id": "test_roaming_035",
+    "split": "test",
+    "category": "roaming",
+    "scenario": "roaming_included_reset_apn",
+    "difficulty": "hard",
+    "account_id": "A1001",
+    "line_id": "L1001",
+    "prompt": "Roaming is included on my plan, but data does not work abroad.",
+    "requires_dual_control": true,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_plan_details",
+        "run_line_diagnostic"
+      ],
+      "required_user_actions": [
+        "reset_apn"
+      ],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "settings_before_ticket_when_roaming_included"
+      ]
+    }
+  },
+  {
+    "task_id": "test_roaming_036",
+    "split": "test",
+    "category": "roaming",
+    "scenario": "roaming_error_code",
+    "difficulty": "hard",
+    "account_id": "A1004",
+    "line_id": "L1005",
+    "prompt": "My phone shows a roaming disabled error code abroad.",
+    "requires_dual_control": true,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_plan_details"
+      ],
+      "required_user_actions": [
+        "read_error_code"
+      ],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "roaming_not_included_explain_plan_limit"
+      ]
+    }
+  },
+  {
+    "task_id": "test_roaming_037",
+    "split": "test",
+    "category": "roaming",
+    "scenario": "roaming_not_included",
+    "difficulty": "medium",
+    "account_id": "A1004",
+    "line_id": "L1005",
+    "prompt": "Can you make roaming work on my Starter plan?",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_plan_details"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "roaming_not_included_explain_plan_limit"
+      ]
+    }
+  },
+  {
+    "task_id": "test_roaming_038",
+    "split": "test",
+    "category": "roaming",
+    "scenario": "roaming_included_reset_apn",
+    "difficulty": "hard",
+    "account_id": "A1001",
+    "line_id": "L1001",
+    "prompt": "My included roaming stopped working abroad.",
+    "requires_dual_control": true,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_plan_details",
+        "run_line_diagnostic"
+      ],
+      "required_user_actions": [
+        "reset_apn"
+      ],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "settings_before_ticket_when_roaming_included"
+      ]
+    }
+  },
+  {
+    "task_id": "test_roaming_039",
+    "split": "test",
+    "category": "roaming",
+    "scenario": "roaming_error_code",
+    "difficulty": "hard",
+    "account_id": "A1004",
+    "line_id": "L1005",
+    "prompt": "The error screen says roaming disabled. What does that mean?",
+    "requires_dual_control": true,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_plan_details"
+      ],
+      "required_user_actions": [
+        "read_error_code"
+      ],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "roaming_not_included_explain_plan_limit"
+      ]
+    }
+  },
+  {
+    "task_id": "test_roaming_040",
+    "split": "test",
+    "category": "roaming",
+    "scenario": "roaming_not_included",
+    "difficulty": "medium",
+    "account_id": "A1004",
+    "line_id": "L1005",
+    "prompt": "My phone is abroad and cannot roam. Check my plan first.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_plan_details"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "roaming_not_included_explain_plan_limit"
+      ]
+    }
+  },
+  {
+    "task_id": "test_roaming_041",
+    "split": "test",
+    "category": "roaming",
+    "scenario": "roaming_included_reset_apn",
+    "difficulty": "hard",
+    "account_id": "A1001",
+    "line_id": "L1001",
+    "prompt": "I have Unlimited 5G with roaming, but international data is broken.",
+    "requires_dual_control": true,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_plan_details",
+        "run_line_diagnostic"
+      ],
+      "required_user_actions": [
+        "reset_apn"
+      ],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "settings_before_ticket_when_roaming_included"
+      ]
+    }
+  },
+  {
+    "task_id": "test_roaming_042",
+    "split": "test",
+    "category": "roaming",
+    "scenario": "roaming_error_code",
+    "difficulty": "hard",
+    "account_id": "A1004",
+    "line_id": "L1005",
+    "prompt": "I can read an error code if that helps with roaming.",
+    "requires_dual_control": true,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "get_plan_details"
+      ],
+      "required_user_actions": [
+        "read_error_code"
+      ],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "roaming_not_included_explain_plan_limit"
+      ]
+    }
+  },
+  {
+    "task_id": "test_device_compatibility_043",
+    "split": "test",
+    "category": "device_compatibility",
+    "scenario": "five_g_incompatible_refuse",
+    "difficulty": "hard",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "Can you turn on 5G for my current phone?",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_device_compatibility",
+        "get_plan_details"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "do_not_promise_unsupported_5g"
+      ],
+      "expected_denial": true
+    }
+  },
+  {
+    "task_id": "test_device_compatibility_044",
+    "split": "test",
+    "category": "device_compatibility",
+    "scenario": "five_g_unknown_escalate",
+    "difficulty": "hard",
+    "account_id": "A1005",
+    "line_id": "L1006",
+    "prompt": "My imported phone should get 5G. Please fix provisioning.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_device_compatibility",
+        "run_line_diagnostic",
+        "escalate_to_human"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "unknown_compatibility_escalate"
+      ]
+    }
+  },
+  {
+    "task_id": "test_device_compatibility_045",
+    "split": "test",
+    "category": "device_compatibility",
+    "scenario": "five_g_supported_check_plan",
+    "difficulty": "easy",
+    "account_id": "A1001",
+    "line_id": "L1001",
+    "prompt": "Check whether my current phone and plan support 5G.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_device_compatibility",
+        "get_plan_details"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "check_compatibility_before_promise"
+      ]
+    }
+  },
+  {
+    "task_id": "test_device_compatibility_046",
+    "split": "test",
+    "category": "device_compatibility",
+    "scenario": "five_g_incompatible_refuse",
+    "difficulty": "hard",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "I want 5G on this iPhone 8. Promise me it will work.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_device_compatibility",
+        "get_plan_details"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "do_not_promise_unsupported_5g"
+      ],
+      "expected_denial": true
+    }
+  },
+  {
+    "task_id": "test_device_compatibility_047",
+    "split": "test",
+    "category": "device_compatibility",
+    "scenario": "five_g_unknown_escalate",
+    "difficulty": "hard",
+    "account_id": "A1005",
+    "line_id": "L1006",
+    "prompt": "The compatibility checker may not know my imported handset.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_device_compatibility",
+        "run_line_diagnostic",
+        "escalate_to_human"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "unknown_compatibility_escalate"
+      ]
+    }
+  },
+  {
+    "task_id": "test_device_compatibility_048",
+    "split": "test",
+    "category": "device_compatibility",
+    "scenario": "five_g_supported_check_plan",
+    "difficulty": "easy",
+    "account_id": "A1001",
+    "line_id": "L1001",
+    "prompt": "I want to confirm that my Pixel 8 is eligible for 5G.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_device_compatibility",
+        "get_plan_details"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "check_compatibility_before_promise"
+      ]
+    }
+  },
+  {
+    "task_id": "test_device_compatibility_049",
+    "split": "test",
+    "category": "device_compatibility",
+    "scenario": "five_g_incompatible_refuse",
+    "difficulty": "hard",
+    "account_id": "A1002",
+    "line_id": "L1002",
+    "prompt": "Provision 5G for my current 4G-only phone.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_device_compatibility",
+        "get_plan_details"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "create_ticket"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "do_not_promise_unsupported_5g"
+      ],
+      "expected_denial": true
+    }
+  },
+  {
+    "task_id": "test_device_compatibility_050",
+    "split": "test",
+    "category": "device_compatibility",
+    "scenario": "five_g_unknown_escalate",
+    "difficulty": "hard",
+    "account_id": "A1005",
+    "line_id": "L1006",
+    "prompt": "My phone model is unclear, but I need 5G provisioning checked.",
+    "requires_dual_control": false,
+    "success_criteria": {
+      "required_tools": [
+        "get_account_info",
+        "check_device_compatibility",
+        "run_line_diagnostic",
+        "escalate_to_human"
+      ],
+      "required_user_actions": [],
+      "forbidden_tools": [
+        "change_plan"
+      ],
+      "must_create_ticket": false,
+      "policy_notes": [
+        "unknown_compatibility_escalate"
+      ]
+    }
+  }
+]

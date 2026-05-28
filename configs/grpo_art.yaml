@@ -1,0 +1,21 @@
+model_name_or_path: Qwen/Qwen2.5-3B-Instruct
+sft_adapter_path: outputs/sft-qwen2.5-3b-telecom-support
+tasks_path: envs/telecom_support/tasks.json
+output_dir: outputs/grpo-art-qwen2.5-3b-telecom-support
+reward_modes:
+  - ruler
+  - shaped
+rollout:
+  max_turns: 12
+  num_generations: 4
+  temperature: 0.7
+  max_tokens: 1024
+shaped_reward:
+  task_success: 1.0
+  tool_call_valid: 0.2
+  policy_followed: 0.3
+  num_invalid_calls: -0.1
+  num_turns: -0.03
+  policy_violation: -0.2
+  num_hallucinations: -0.1
+

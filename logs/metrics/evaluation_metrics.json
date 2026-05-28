@@ -1,0 +1,78 @@
+{
+  "aggregate": {
+    "num_tasks": 5,
+    "pass@1": 1.0,
+    "tool_call_accuracy": 1.0,
+    "invalid_tool_call_rate": 0.0,
+    "policy_violation_rate": 0.0,
+    "average_turns": 6.2,
+    "hallucination_rate": 0.0
+  },
+  "per_task": [
+    {
+      "task_id": "test_no_signal_016",
+      "category": "no_signal",
+      "success": true,
+      "tool_call_accuracy": 1.0,
+      "invalid_tool_calls": 0,
+      "policy_violations": [],
+      "hallucinations": 0,
+      "turns": 6,
+      "missing_tools": [],
+      "missing_user_actions": [],
+      "forbidden_used": []
+    },
+    {
+      "task_id": "test_bill_017",
+      "category": "billing",
+      "success": true,
+      "tool_call_accuracy": 1.0,
+      "invalid_tool_calls": 0,
+      "policy_violations": [],
+      "hallucinations": 0,
+      "turns": 6,
+      "missing_tools": [],
+      "missing_user_actions": [],
+      "forbidden_used": []
+    },
+    {
+      "task_id": "test_contract_018",
+      "category": "plan_change",
+      "success": true,
+      "tool_call_accuracy": 1.0,
+      "invalid_tool_calls": 0,
+      "policy_violations": [],
+      "hallucinations": 0,
+      "turns": 7,
+      "missing_tools": [],
+      "missing_user_actions": [],
+      "forbidden_used": []
+    },
+    {
+      "task_id": "test_roaming_019",
+      "category": "roaming",
+      "success": true,
+      "tool_call_accuracy": 1.0,
+      "invalid_tool_calls": 0,
+      "policy_violations": [],
+      "hallucinations": 0,
+      "turns": 7,
+      "missing_tools": [],
+      "missing_user_actions": [],
+      "forbidden_used": []
+    },
+    {
+      "task_id": "test_device_020",
+      "category": "device_compatibility",
+      "success": true,
+      "tool_call_accuracy": 1.0,
+      "invalid_tool_calls": 0,
+      "policy_violations": [],
+      "hallucinations": 0,
+      "turns": 5,
+      "missing_tools": [],
+      "missing_user_actions": [],
+      "forbidden_used": []
+    }
+  ]
+}
